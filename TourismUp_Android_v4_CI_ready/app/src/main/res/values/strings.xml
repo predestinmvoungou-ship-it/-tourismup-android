@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TourismUp RCA</string>
+    <string name="app_tagline">Tourisme Culturel &amp; Solidaire</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_explore">Explorer</string>
+    <string name="nav_circuits">Circuits</string>
+    <string name="nav_marketplace">Boutique</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Home -->
+    <string name="hero_title">Découvrez la Centrafrique Authentique</string>
+    <string name="hero_subtitle">Circuits, artisanat &amp; rencontres uniques</string>
+    <string name="cta_explore">Commencer l'aventure</string>
+    <string name="search_hint">Sites, artisans, circuits...</string>
+
+    <!-- Categories -->
+    <string name="cat_nature">Sites Naturels</string>
+    <string name="cat_culture">Patrimoine</string>
+    <string name="cat_artisanat">Artisanat</string>
+    <string name="cat_hotels">Hébergements</string>
+    <string name="cat_restaurants">Restauration</string>
+    <string name="cat_guides">Guides</string>
+
+    <!-- Circuits -->
+    <string name="circuit_solidarity_label">Circuit Solidaire</string>
+    <string name="circuit_eco_label">Éco-tourisme</string>
+    <string name="circuit_culture_label">Culture &amp; Musique</string>
+    <string name="book_now">Réserver</string>
+    <string name="price_per_person">Prix par personne</string>
+
+    <!-- Marketplace -->
+    <string name="marketplace_title">Marketplace Artisanale</string>
+    <string name="add_to_cart">Ajouter au panier</string>
+    <string name="buy_now">Acheter</string>
+
+    <!-- Payment -->
+    <string name="payment_method">Méthode de paiement</string>
+    <string name="payment_orange_money">Orange Money</string>
+    <string name="payment_cash">Paiement à la livraison</string>
+    <string name="payment_processing">Traitement du paiement...</string>
+    <string name="payment_success">Paiement réussi !</string>
+    <string name="payment_failed">Échec du paiement</string>
+
+    <!-- Offline -->
+    <string name="offline_title">Mode hors connexion</string>
+    <string name="offline_message">Certaines fonctionnalités sont limitées</string>
+    <string name="sync_pending">Synchronisation en attente...</string>
+
+    <!-- Errors -->
+    <string name="error_network">Pas de connexion internet</string>
+    <string name="error_server">Erreur serveur</string>
+    <string name="error_unknown">Une erreur est survenue</string>
+    <string name="retry">Réessayer</string>
+
+    <!-- Community -->
+    <string name="community_title">Notre communauté solidaire</string>
+    <string name="community_subtitle">Chaque réservation soutient les communautés locales</string>
+    <string name="stat_artisans">Artisans</string>
+    <string name="stat_guides">Guides</string>
+    <string name="stat_circuits">Circuits</string>
+    <string name="stat_revenue">FCFA reversés</string>
+</resources>

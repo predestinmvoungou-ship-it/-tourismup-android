@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CORRECTION : ce fichier était référencé dans AndroidManifest.xml
+  (android:fullBackupContent="@xml/backup_rules") mais absent du pack original.
+  Équivalent de data_extraction_rules.xml pour Android 6.0–11 (API 23–30).
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="auth_prefs.preferences_pb" />
+</full-backup-content>

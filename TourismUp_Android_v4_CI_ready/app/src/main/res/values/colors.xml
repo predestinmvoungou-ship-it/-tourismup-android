@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#1A5F2A</color>
+    <color name="primary_green_light">#2D8A4E</color>
+    <color name="secondary_gold">#D4A017</color>
+    <color name="accent_terracotta">#C75B39</color>
+    <color name="dark_background">#1A1A2E</color>
+    <color name="light_background">#F5F5F0</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="error_red">#B00020</color>
+
+    <!-- Legacy support -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

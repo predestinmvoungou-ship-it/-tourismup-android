@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CORRECTION : ce fichier était référencé dans AndroidManifest.xml
+  (android:dataExtractionRules="@xml/data_extraction_rules") mais absent du pack
+  original — son absence provoque une erreur de build (ressource introuvable).
+
+  Règles de sauvegarde/transfert d'appareil (Android 12+). On exclut le contenu
+  sensible (session utilisateur, préférences d'authentification) du transfert
+  automatique vers un nouvel appareil pour éviter qu'une session reste active
+  sur un appareil non vérifié par l'utilisateur.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="auth_prefs.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="auth_prefs.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>

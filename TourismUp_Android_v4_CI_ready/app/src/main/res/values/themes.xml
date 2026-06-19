@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TourismUp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary_green</item>
+        <item name="android:navigationBarColor">@color/light_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!--
+      CORRECTION : le thème de démarrage doit étendre Theme.SplashScreen
+      (fourni par androidx.core:core-splashscreen) pour que installSplashScreen()
+      dans MainActivity.kt fonctionne. La version précédente l'étendait depuis
+      Theme.TourismUp (un thème Material classique), ce qui provoque une erreur
+      au lancement de l'application : "You need to use a Theme.SplashScreen
+      theme or add a window background".
+      postSplashScreenTheme bascule automatiquement vers Theme.TourismUp
+      une fois le splash terminé.
+    -->
+    <style name="Theme.TourismUp.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/primary_green</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.TourismUp</item>
+    </style>
+</resources>
+
